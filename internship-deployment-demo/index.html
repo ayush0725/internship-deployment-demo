@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Internship Deployment Demo</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        header {
+            background: #1d4ed8;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        main {
+            max-width: 750px;
+            margin: 70px auto;
+            padding: 40px 20px;
+            text-align: center;
+            background: white;
+            border-radius: 12px;
+        }
+
+        h1 {
+            color: #1d4ed8;
+        }
+
+        p {
+            line-height: 1.7;
+            color: #475569;
+        }
+
+        button {
+            background: #1d4ed8;
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #1e40af;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                margin: 30px 15px;
+                padding: 30px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Internship Project</h2>
+    </header>
+
+    <main>
+        <h1>Welcome to My Demo Website!</h1>
+
+        <p>
+            This website is developed as part
+            of my internship web deployment task.
+        </p>
+
+        <p>
+            The purpose of this project is to
+            demonstrate website development,
+            testing and deployment.
+        </p>
+
+        <button onclick="showMessage()">
+            Test Website
+        </button>
+
+        <p id="result"></p>
+    </main>
+
+    <footer>
+        Demo Web Deployment | Internship Task 2
+    </footer>
+
+    <script>
+        function showMessage() {
+            document.getElementById("result").innerText =
+                "Success! Your website is working correctly.";
+        }
+    </script>
+
+</body>
+</html>
